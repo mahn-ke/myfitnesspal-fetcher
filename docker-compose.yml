@@ -2,7 +2,7 @@ version: "3.8"
 
 services:
   app:
-    image: ghcr.io/mahn-ke/myfitnesspal-fetcher:latest@sha256:f2edb843682a560f056c0cf7136418cb81dfa804b4861885a9f6a7fa652e394f
+    image: ghcr.io/mahn-ke/myfitnesspal-fetcher:latest@sha256:bc8350ad56495caa0ec23d2ce94acd5b570e82019b16095f7ff9275e699d7605
     restart: unless-stopped
     environment:
       - RUN_AT_STARTUP=true
